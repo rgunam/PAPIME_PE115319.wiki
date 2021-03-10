@@ -1,9 +1,8 @@
   * [Home](https://github.com/rgunam/PAPIME_PE115319/wiki)
-  * [Installation](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Tema 1](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
+    * [Conceptos teóricos](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Simulador](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Práctica](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
 
