@@ -1,4 +1,4 @@
-  * [Home](https://https://github.com/rgunam/PAPIME_PE115319/wiki)
+  * [Home](https://github.com/rgunam/PAPIME_PE115319/wiki)
   * [Installation](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
