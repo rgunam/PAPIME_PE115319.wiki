@@ -18,8 +18,4 @@ Los recursos contenidos en este sitio y los materiales presentados, fueron reali
 
 
 ***
-
-
-**Desarrolló: Roberto Giovanni Ramírez Chavarría**
-
-**Todos los derechos reservados 2021.**
+![](https://github.com/rgunam/PAPIME_PE115319/blob/main/img/7.png)
