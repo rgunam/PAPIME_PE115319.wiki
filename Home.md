@@ -14,7 +14,7 @@ El contenido está divido en los siguientes temas:
 
 **4. Recursos extras sobre sistemas de instrumentación**
 
-Los recursos contenidos en este sitio y los materiales presentados, fueron realizados gracias al apoyo del proyecto UNAM-DGAPA-PAPIME-PE115318.
+Los recursos contenidos en este sitio y los materiales presentados, fueron realizados gracias al apoyo del proyecto UNAM-DGAPA-PAPIME-PE115319.
 
 
 ***
