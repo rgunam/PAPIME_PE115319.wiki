@@ -1,5 +1,4 @@
-# Bienvenido al sitio web del Proyecto PAPIME PE115319
-### Recursos didácticos Medición e Instrumentación en Ingeniería Eléctrica-Electrónica
+![](https://github.com/rgunam/PAPIME_PE115319/blob/main/img/2.png)
 
 ***
 
