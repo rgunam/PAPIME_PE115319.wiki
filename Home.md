@@ -2,7 +2,7 @@
 
 ***
 
-En este sitio encontrarás recursos didácticos para mejorar el proceso enseñanza/aprendizaje de asignaturas relacionadas con Medición e Instrumentación.
+En este sitio encontrarás recursos didácticos para mejorar el proceso enseñanza/aprendizaje de asignaturas relacionadas con Medición e Instrumentación en Ingeniería.
 
 El contenido está divido en los siguientes temas:
 
