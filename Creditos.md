@@ -17,10 +17,10 @@
 ### Académicos UNAM
 
 
-* Ing. Abel Villanueva Peña
-* Ing. Alberto Arellano Figueroa
-* Ing. Eduardo Hernández Romero
-* M.I. Daniel Martínez Gutiérrez 
-* Dr. Roberto Giovanni Ramírez Chavarría
-* Dra. Celia Sánchez Pérez
+* Ing. Abel Villanueva Peña (Prof. de Laboratorio, Facultad de Ingeniería, UNAM)
+* Ing. Alberto Arellano Figueroa (Prof. de Laboratorio, Facultad de Ingeniería, UNAM)
+* Ing. Eduardo Hernández Romero (Prof. de Laboratorio, Facultad de Ingeniería, UNAM)
+* M.I. Daniel Martínez Gutiérrez (Prof. de Teoría, Técnico Académico, Facultad de Ingeniería, UNAM)
+* Dr. Roberto Giovanni Ramírez Chavarría (Prof. de Teoría, Investigador de Carrera, Instituto de Ingeniería, UNAM)
+* Dra. Celia Sánchez Pérez (Responsable, Investigador de Carrera, Instituto de Ciencias Aplicadas y Tecnología, UNAM)
 
