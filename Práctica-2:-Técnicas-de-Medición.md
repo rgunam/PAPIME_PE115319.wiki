@@ -1,4 +1,4 @@
-# Práctica 2: Técnicas de Medición
+# Práctica 2: Estimación de parámetros
 
 Objetivo:
 El alumno implementará de forma práctica el problema de estimación del valor de un resistor mediante la medición de señales de voltaje y propondrá el mejor método para aproximar el valor estimado al valor real del resistor en cuestión.
