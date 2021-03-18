@@ -4,7 +4,7 @@
     * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-1:-Caracterizaci%C3%B3n-din%C3%A1mica)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-1:-Caracterizaci%C3%B3n-din%C3%A1mica-de-un-instrumento)
   * [Tema 2: Técnicas de Medición](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-2)
-    * [Conceptos teóricos - Error Aleatorio](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Ruido.pdf)
+    * [Conceptos teóricos - Error Aleatorio](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf)
     * [Conceptos teóricos - Ruido](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Ruido.pdf)
     * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-2:-T%C3%A9cnicas-de-Medici%C3%B3n)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-2:-T%C3%A9cnicas-de-Medici%C3%B3n)
