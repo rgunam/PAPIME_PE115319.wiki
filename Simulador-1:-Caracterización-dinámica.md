@@ -1,7 +1,7 @@
 # Caracterización dinámica de sistemas de instrumentación
 
 ## Lectura previa
-Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Caracterizacion_Dinamica.pdf)
+Es importante que antes de comenzar este tutorial hayas leído la presentación sobre **Caracterización Dinámica** la cual puedes descargar [Aquí](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Caracterizacion_Dinamica.pdf)
 
 ## Ejercicio. 
 El circuito equivalente de un sensor capacitivo de humedad y su etapa de acondicionamiento tienen la siguiente estructura
