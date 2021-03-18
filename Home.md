@@ -2,19 +2,19 @@
 
 ***
 
-En este sitio encontrarás recursos didácticos para mejorar el proceso enseñanza/aprendizaje de asignaturas relacionadas con Medición e Instrumentación en Ingeniería.
+## En este sitio encontrarás recursos didácticos para mejorar el proceso enseñanza/aprendizaje de asignaturas relacionadas con Medición e Instrumentación en Ingeniería.
 
-El contenido está divido en los siguientes temas:
+### El contenido está divido en los siguientes temas:
 
-**1. Caracterización de los sistemas de instrumentación**
+### **1. Caracterización de los sistemas de instrumentación**
 
-**2. Análisis de incertidumbre**
+### **2. Análisis de incertidumbre**
 
-**3. Técnicas de Medición**
+### **3. Técnicas de Medición**
 
-**4. Recursos extras sobre sistemas de instrumentación**
+### **4. Recursos extras sobre sistemas de instrumentación**
 
-Los recursos contenidos en este sitio y los materiales presentados, fueron realizados gracias al apoyo del proyecto UNAM-DGAPA-PAPIME-PE115319.
+## Los recursos contenidos en este sitio y los materiales presentados, fueron realizados gracias al apoyo del proyecto UNAM-DGAPA-PAPIME-PE115319.
 
 
 ***
