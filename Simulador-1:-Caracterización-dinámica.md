@@ -86,7 +86,7 @@ Una vez seleccionado **Data tips**, el cursor cambiara de flecha a cruz cuando s
 **Compara tu respuesta con el cálculo obtenido con la ecuación obtenida en la Diapositiva 12/32 de la Presentación**
 
 ***
-# ACTIVIDAD ENTREGABLE
+## ACTIVIDAD ENTREGABLE
 Para comprobar que todo ha funcionado correctamente, y que has logrado simular el ejercicio. Obtén una captura de pantalla mostrando el **Data tip** en un tiempo de 6.9 ms. 
 Además incluye, un párrafo de análisis de resultados. Es decir, compara lo que se obtiene en con el cálculo teórico y con la simulación. Además, ¿qué pasa con el error cuando el tiempo de establecimiento es mayor?
 
