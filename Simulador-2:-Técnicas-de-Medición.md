@@ -1,7 +1,8 @@
 # Análisis del error aleatorio y ruido en los sistemas de instrumentación
 
 ## Lectura previa
-Es importante que antes de comenzar este tutorial hayas leído el documento sobre **Análisis del error aleatorio** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf)
+Es importante que antes de comenzar este tutorial hayas leído el documento sobre **Análisis del error aleatorio** la cual puedes descargar [Aquí](https://rgunam.github.io/docs_mei/Tutorial_Error_Aleatorio.pdf), así como la presentación sobre **Ruido** disponible [Aquí](https://rgunam.github.io/docs_mei/Ruido.pdf).
+
 
 ## Ejercicio
 Generación de señales aleatorias en MATLAB
