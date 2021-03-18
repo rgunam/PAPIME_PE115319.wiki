@@ -4,7 +4,7 @@
     * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-1:-Caracterizaci%C3%B3n-din%C3%A1mica)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-1:-Caracterizaci%C3%B3n-din%C3%A1mica-de-un-instrumento)
   * [Tema 2: Técnicas de Medición](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-2)
-    * [Conceptos teóricos](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Sensores%20Resistivos.pdf)
+    * [Conceptos teóricos](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Ruido.pdf)
     * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-2:-T%C3%A9cnicas-de-medici%C3%B3ne)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-2:-T%C3%A9cnicas-de-Medici%C3%B3n)
   * [Tema 3: Instrumentos y Dispositivos Inteligentes](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
