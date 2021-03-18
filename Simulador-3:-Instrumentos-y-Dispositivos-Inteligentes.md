@@ -1,4 +1,4 @@
-# Medición de resistencia
+# Instrumento para medición de resistencia
 
 
 ## Lectura previa
