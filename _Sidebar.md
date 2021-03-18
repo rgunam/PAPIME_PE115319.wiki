@@ -1,6 +1,6 @@
   * [Home](https://github.com/rgunam/PAPIME_PE115319/wiki)
   * [Tema 1](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
-    * [Conceptos teóricos](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Conceptos teóricos](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Caracterizacion_Dinamica.pdf)
     * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-1:-Caracterizaci%C3%B3n-din%C3%A1mica)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-1:-Caracterizaci%C3%B3n-din%C3%A1mica-de-un-instrumento)
   * [Tema 2](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
