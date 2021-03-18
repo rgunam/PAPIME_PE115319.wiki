@@ -6,11 +6,11 @@
 
 ### El contenido está divido en los siguientes temas:
 
-### **1. Caracterización de los sistemas de instrumentación**
+### **1. Caracterización de los Sistemas de Instrumentación**
 
-### **2. Análisis de incertidumbre**
+### **2. Técnicas de Medición**
 
-### **3. Técnicas de Medición**
+### **3. Instrumentos y Dispositivos Inteligentes**
 
 ### **4. Recursos extras sobre sistemas de instrumentación**
 
