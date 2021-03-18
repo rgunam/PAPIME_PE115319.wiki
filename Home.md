@@ -1,4 +1,4 @@
-![](https://github.com/rgunam/PAPIME_PE115319/blob/main/img/2.png&s=200))
+![](https://github.com/rgunam/PAPIME_PE115319/blob/main/img/2.png)
 
 ***
 
