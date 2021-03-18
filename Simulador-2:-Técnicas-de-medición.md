@@ -95,7 +95,7 @@ Sí todo está correcto debemos obtener una gráfica similar a la siguiente
 
 ***
 
-# ACTIVIDAD
+## ACTIVIDAD ENTREGABLE
 
 1) Repita el ejercicio anterior pero ahora considere 5 volts en la fuente de alimentación. El rango de medida debe ser de 50 a 150 ohms. Fije la resistencia de compensación R en el valor adecuado para encontrar el equilibro del puente de la forma que este esté a la mitad de la escala de salida._(Ayuda: El valor de R debe estar en la mitad del rango [Rx_min, Rx_max]_).
 
@@ -113,6 +113,6 @@ Obtenga las conclusiones sobre como modifica R1 la linealidad, y a su vez el err
 
 3) De solución a la TAREA de la página 23 de la presentación. Note que esta vez el puente está alimentado con una fuente de corriente. Como sugerencia, usen divisores de corriente para el análisis.
 
-**La entrega deberá hacerse en un documento .pdf enviándola al correo del profesor con asunto ACTIVIDAD 4 MeI 2020-2**
+**La entrega deberá hacerse en un documento .pdf enviándola al correo tu profesor@**
 
-**FECHA DE ENTREGA: Viernes 24 de abril de 2020** 
+
