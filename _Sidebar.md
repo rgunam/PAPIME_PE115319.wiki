@@ -9,7 +9,7 @@
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-2:-T%C3%A9cnicas-de-Medici%C3%B3n)
   * [Tema 3: Instrumentos y Dispositivos Inteligentes](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
     * [Conceptos teóricos](https://github.com/rgunam/PAPIME_PE115319/blob/main/docs/Sensores%20Resistivos.pdf)
-    * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-2:-T%C3%A9cnicas-de-medici%C3%B3ne)
+    * [Simulador](https://github.com/rgunam/PAPIME_PE115319/wiki/Simulador-3:-Instrumentos-y-Dispositivos-Inteligentes)
     * [Práctica](https://github.com/rgunam/PAPIME_PE115319/wiki/Pr%C3%A1ctica-3:-Instrumentos-y-Dispositivos-Inteligentes)
 * [Extras](https://github.com/rgunam/PAPIME_PE115319/wiki/TEMA-1)
     * [Cuadernos interactivos](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
