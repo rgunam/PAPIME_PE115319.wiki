@@ -79,5 +79,7 @@ Aunque ambos estimadores parecen tener un comportamiento similar en sus expresio
 
 
 ***
-## Actividad
+## ACTIVIDAD ENTREGABLE
 Elabora un documento .pdf en donde expliques breve y concisamente los códigos de Arduino y MATLAB, usados en esta práctica. Además, mide con un multímetro el valor de la resistencia _R_ y compáralo con los estimadores obtenidos. Elabora una conclusión sobre cual de los dos métodos es el que más aproxima el valor de la resistencia, y justifica tu respuesta.
+
+** Envía un documento .pdf con lo solicitado anteriormente y envíalo a tu profesor@ **
