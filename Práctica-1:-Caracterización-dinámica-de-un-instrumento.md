@@ -1,4 +1,4 @@
-# Sistema de instrumentación: Circuito RC
+# Sistema de instrumentación: Sensores Capacitivos
 
 * Paso 1: Arma el circuito eléctrico y su conexión con Arduino, como lo muestra la siguiente figura
 
